@@ -1,0 +1,15 @@
+# Path: backend/requirements.txt
+fastapi
+uvicorn[standard]
+python-dotenv
+langchain
+langchain-openai
+langchain-anthropic
+langchain-chroma
+langchainhub
+pypdf
+tiktoken
+python-multipart
+passlib[bcrypt]
+python-jose[cryptography]
+bcrypt

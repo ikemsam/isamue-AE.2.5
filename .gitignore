@@ -1,0 +1,19 @@
+# Path: .gitignore
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+chroma/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+*.log
+
+# IDEs
+.vscode/
+.idea/

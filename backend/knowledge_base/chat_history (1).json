@@ -1,0 +1,37 @@
+[
+  {
+    "id": "initial",
+    "text": "Hello! I'm your AI Career Consultant. How can I assist you today?",
+    "sender": "bot"
+  },
+  {
+    "id": "1752591808535",
+    "text": "hello ",
+    "sender": "user"
+  },
+  {
+    "id": "1752591815975",
+    "text": "The information to answer that question is not in the provided documents.",
+    "sender": "bot"
+  },
+  {
+    "id": "1752591829857",
+    "text": "What are the top 10 skills according to the Future of Jobs report?",
+    "sender": "user"
+  },
+  {
+    "id": "1752591836911",
+    "text": "The top 10 skills according to the Future of Jobs Report 2023 are:\n\n1. Analytical thinking\n2. Creative thinking\n3. Resilience, flexibility, and agility\n4. Motivation and self-awareness\n5. Curiosity and lifelong learning\n6. Technological literacy\n7. Dependability and attention to detail\n8. Empathy and active listening\n9. Leadership and social influence\n10. Quality control\n\nThese skills are considered core skills for workers in 2023 by the surveyed organizations [Source 8].",
+    "sender": "bot"
+  },
+  {
+    "id": "1752591864217",
+    "text": "Based on that list, find me training courses for Creative Thinking",
+    "sender": "user"
+  },
+  {
+    "id": "1752591869907",
+    "text": "Here are some training courses for Creative Thinking:\n\n1. **Advanced Creative Thinking Bootcamp** - Available on Coursera\n2. **Mastering Creative Thinking for Professionals** - Available on Udemy\n\nThese courses can help you enhance your creative thinking skills.",
+    "sender": "bot"
+  }
+]
